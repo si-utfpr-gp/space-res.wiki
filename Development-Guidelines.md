@@ -11,7 +11,8 @@ Antes de iniciar qualquer implementação:
 3. Associe a Issue a um Milestone.
 4. Adicione a Issue ao Project.
 5. Divida tarefas grandes em Issues menores quando necessário.
-6. Só depois do planejamento crie a branch e inicie o desenvolvimento.
+7. Cada tarefa/feature deve ser planejada e aprovada pelo professor antes do incio do desenvolvimento. 
+7. Só depois do planejamento e aprovação crie a branch e inicie o desenvolvimento.
 
 Issues, Milestones e tasks podem ser escritas em português para facilitar a organização e a orientação do time.
 
