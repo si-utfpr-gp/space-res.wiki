@@ -1,6 +1,6 @@
 # Orientações de Desenvolvimento
 
-Este documento define o fluxo de planejamento, desenvolvimento e entrega de tarefas no projeto SR-UTFPR(GP).
+Este documento define o fluxo de planejamento, desenvolvimento e entrega de tarefas no projeto.
 
 ## Planejamento antes do desenvolvimento
 
@@ -69,6 +69,17 @@ fix(spaces): prevent booking unavailable spaces
 test(reservations): cover overlapping date validation
 chore(dependencies): update Rails dependencies
 ```
+
+### Allowed Types:
+- `feat`: New feature or user-facing capability.
+- `fix`: Bug fix.
+- `refactor`: Code restructuring without functional behavior changes.
+- `test`: Adding or correcting automated tests.
+- `chore`: Tooling, configuration, dependencies, or repository maintenance.
+- `docs`: Documentation updates only.
+- `style`: Formatting, whitespace, or lint-only fixes (no code logic change).
+- `perf`: Performance improvements.
+- `ci`: Continuous integration scripts or workflows.
 
 Regras para commits:
 
